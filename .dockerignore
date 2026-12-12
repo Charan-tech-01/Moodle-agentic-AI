@@ -1,0 +1,13 @@
+.venv
+__pycache__
+*.pyc
+.git
+.gitignore
+.env
+.DS_Store
+finalyear
+mysql-data
+.mysql-admin.json
+.mysql-import.cnf
+.env.before-local-mysql
+.pytest_cache

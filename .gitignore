@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+*.log
+finalyear/
+.env
+data/mentor_assignments.json
+*.sql
+peek_report.txt
+mysql-data/
+.mysql-admin.json
+.mysql-import.cnf
+.env.before-local-mysql
+.pytest_cache/
